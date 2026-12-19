@@ -34,7 +34,7 @@ PixVerse V7 is PixVerse V7 text-to-video with motion control and up to 60s.
 
 - **140** prompts in this collection
 - **7** Category
-- Last updated: 2026-12-18
+- Last updated: 2026-12-19
 - apimart.ai/model/pixverse-v7
 
 ## Browse by Category
